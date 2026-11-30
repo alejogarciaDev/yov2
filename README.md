@@ -23,20 +23,19 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Full-Stack & Backend Developer** focused on building practical web applications, business management systems, and automated workflows for real-world use.
+I'm an **AI Engineer** with a strong Full-Stack & Backend foundation, focused on building production-ready AI agents, intelligent automations, and scalable software for real-world business operations.
 
 💼 **What I can build for you:**
-- **Backend & REST APIs:** scalable services with `Python (FastAPI)`, `Node.js`, `PostgreSQL`, and `MySQL`
-- **Web & Mobile Applications:** responsive frontends and cross-platform apps with `Flutter`
-- **Business Management Systems:** custom platforms for inventory, orders, users, and operations
-- **Process Automation:** workflow automation and AI/API integrations using `n8n` and modern LLM APIs
+- **AI Agents & Multi-Agent Systems:** autonomous workflows, tool-calling pipelines, and human-in-the-loop systems using modern `LLM APIs`
+- **AI-Powered Automation & Bots:** end-to-end process automation with `n8n`, WhatsApp/omnichannel bots, audio transcription, and structured data extraction
+- **Backend & AI Infrastructure:** scalable REST APIs and services with `Python (FastAPI)`, `Node.js`, `PostgreSQL`, and `MySQL`
+- **Full-Stack & Business Platforms:** custom web dashboards, management systems, and cross-platform apps with `Flutter`
 
 🚀 **Currently focused on:**
-- Delivering reliable, production-ready software for businesses and clients
-- Backend architecture, deployment, and infrastructure (`Docker`, `Linux`, `Cloudflare`)
+- Designing reliable, production-ready agentic workflows and AI integrations for businesses
+- Backend architecture, deployment, and self-hosted infrastructure (`Docker`, `Linux`, `Cloudflare`)
 
 ---
-
 ## 🛠 Tech Stack
 
 #### 🔧 Languages
